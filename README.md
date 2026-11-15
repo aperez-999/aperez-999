@@ -4,7 +4,6 @@
 
 # 🏎️ Alejandro Perez-Rivero
 **Software Engineer | Full-Stack & iOS Development**  
-*Incoming Associate Software Engineer at Royal Caribbean Group — January 2027.*
 <br/>
 
 <a href="https://alejandroperezrivero.tech/"><img src="https://img.shields.io/badge/Portfolio-2DB47D?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>

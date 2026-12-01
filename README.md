@@ -21,7 +21,7 @@
 - 🎓 I'm studying **Computer Science at FIU Honors College**, graduating in **December 2026**
 - 🛳 I'm returning to **Royal Caribbean Group as an Associate Software Engineer in January 2027**, after interning there this summer
 - 📱 I'm working on **[NutriFlow](https://nutriflowdev.vercel.app/)** and building its native **iOS app with Swift**
-- 🚀 I built **[Offervia](https://offervia.app)** to help with resume tailoring, interview practice, and keeping track of job applications
+- 🚀 I built [**Offervia**](https://offervia.vercel.app/) to help students and new grads improve their resumes, prepare for interviews, and manage their job search.
 - 🧠 Most of my work is in **React, Next.js, TypeScript, and Java/Spring Boot**. Lately, I've been spending more time with **Swift**
 - 🤝 I'm open to working with others on **open-source projects, developer tools, and web or mobile apps**
 
@@ -125,15 +125,15 @@
 
 ## 📌 Featured Projects
 
-### 🚀 [Offervia v2.2](https://offervia.app) — Career Platform
-`Next.js 15` `TypeScript` `Supabase` `Stripe` `Groq API` `Sentry` `Tailwind CSS` `Framer Motion`
-> A job-search app for tailoring resumes, practicing interviews, and organizing applications.
+### 🚀 [Offervia](https://offervia.vercel.app/)
+`Next.js 15` `TypeScript` `Supabase` `Stripe` `Groq API` `Sentry` `Tailwind CSS` `Framer Motion` `Vercel`
+> A free tool for students and new grads to work on applications, practice interviews, and keep track of their job search.
 
-- Built resume tailoring, interview coaching, cover letter generation with PDF export, and job keyword scanning
-- Added workspaces to keep application documents and their versions together
-- Set up **Stripe subscriptions**, usage limits, and webhooks to keep billing status in sync
-- Updated Supabase access policies, removed unused tables and duplicate indexes, and added **Sentry** error reporting
-- Improved the mobile layouts and product demos, and added **Playwright** tests for key app flows
+- Built job keyword scanning, resume tailoring, a resume bullet checker, and cover letter generation
+- Added mock interviews with feedback on each answer, application tracking, follow-up reminders, and side-by-side offer comparisons
+- Built a Student Hub with email templates, student discounts, and free learning resources
+- Used Supabase for authentication, saved resumes, application data, and file storage
+- Added daily AI usage limits, account data export and deletion, and Vitest and Playwright tests
 
 ### 🏋️ [NutriFlow](https://nutriflowdev.vercel.app/) — Fitness, Nutrition & Readiness | Web + iOS
 `React` `Vite` `Chakra UI` `Node.js` `Express` `MongoDB` `Groq API` `Swift (iOS)`

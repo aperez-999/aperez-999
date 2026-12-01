@@ -18,11 +18,11 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 I'm studying **Computer Science at FIU Honors College**, graduating in **December 2026**
-- 🛳 I'm returning to **Royal Caribbean Group as an Associate Software Engineer in January 2027**, after interning there this summer
+- 🎓 I'm studying **Computer Science at FIU Honors College**, with graduation expected in **December 2026**
+- 🛳 I'm returning to **Royal Caribbean Group as an Associate Software Engineer in January 2027**, after my 2026 internship
 - 📱 I'm working on **[NutriFlow](https://nutriflowdev.vercel.app/)** and building its native **iOS app with Swift**
 - 🚀 I built [**Offervia**](https://offervia.vercel.app/) to help students and new grads improve their resumes, prepare for interviews, and manage their job search.
-- 🧠 Most of my work is in **React, Next.js, TypeScript, and Java/Spring Boot**. Lately, I've been spending more time with **Swift**
+- 🧠 Most of my work is in **React, Next.js, TypeScript, and Java/Spring Boot**
 - 🤝 I'm open to working with others on **open-source projects, developer tools, and web or mobile apps**
 
 <br/>
@@ -112,7 +112,7 @@
 ### 🛳 Boats Group — Software Developer Intern
 *Summer 2025 | Miami, FL*
 - Delivered **10+ production features** using **React, TypeScript, Node.js, and Tailwind CSS**
-- Improved **photo-upload UX** and resolved **CORS/image bugs**, reducing invalid submissions by **80%**
+- Improved **photo-upload UX** and fixed **CORS errors and image-upload bugs**, reducing invalid submissions by **80%**
 - Built and launched **Private Seller Analytics**, integrating real-time metrics and **Kameleoon A/B testing**
 - Used **AWS S3** for media delivery, reducing image-load latency by **20%**
 - Worked in Agile sprints, reviewed GitHub pull requests, and coordinated testing with QA
@@ -126,7 +126,7 @@
 ## 📌 Featured Projects
 
 ### 🚀 [Offervia](https://offervia.vercel.app/)
-`Next.js 15` `TypeScript` `Supabase` `Stripe` `Groq API` `Sentry` `Tailwind CSS` `Framer Motion` `Vercel`
+`Next.js 15` `React 19` `TypeScript` `Supabase` `Groq API` `Tailwind CSS 4` `Vercel`
 > A free tool for students and new grads to work on applications, practice interviews, and keep track of their job search.
 
 - Built job keyword scanning, resume tailoring, a resume bullet checker, and cover letter generation
@@ -135,15 +135,24 @@
 - Used Supabase for authentication, saved resumes, application data, and file storage
 - Added daily AI usage limits, account data export and deletion, and Vitest and Playwright tests
 
-### 🏋️ [NutriFlow](https://nutriflowdev.vercel.app/) — Fitness, Nutrition & Readiness | Web + iOS
+### 🏋️ [NutriFlow](https://nutriflowdev.vercel.app/) — Fitness, Nutrition & Readiness | Web + iOS in Development
 `React` `Vite` `Chakra UI` `Node.js` `Express` `MongoDB` `Groq API` `Swift (iOS)`
 > Track meals, workouts, and recovery in one place, with a daily readiness score. The web app is live, and I'm building the iOS version.
 
 - Built meal and workout logging with **React, Express, and MongoDB**
 - Used the same **readiness calculation** on the frontend and backend so the score stays consistent
 - Added saved plans, coach conversations that sync across devices, and food and exercise search
-- Let users export their data or delete their account
+- Added account data export and deletion
 - Currently building a **native iOS app with Swift**
+
+### 🛠️ [PerezDev CLI](https://github.com/aperez-999/perezdev-hub) — AI Coding Tool Configuration
+`TypeScript` `Node.js` `MCP` `GitHub Actions`
+
+> A CLI for keeping skills, rules, and MCP settings consistent across AI coding tools.
+
+- Built configuration syncing for Claude Code, Codex, Cursor, GitHub Copilot, and other coding tools
+- Added a lockfile to record installed configuration and CI checks to catch missing or modified files
+- Added change previews, backups, and rollback support for configuration updates
 
 ### ❤️ [Corazones Vivos Inc.](https://corazonesvivos.org) — Nonprofit Outreach Platform
 `Next.js` `TypeScript` `Tailwind CSS` `SEO` `Vercel`
@@ -169,4 +178,3 @@ Most of my time outside school goes into building and improving my projects. I'm
 <a href="https://linkedin.com/in/aperezrivero"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:alexperezr456@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
-
